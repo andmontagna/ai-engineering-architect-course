@@ -1,0 +1,12 @@
+### Health check (optional)
+GET http://localhost:8000/docs
+
+###
+
+### Prediction request
+POST http://localhost:8000/predict
+Content-Type: application/json
+
+{
+  "features": [0.5, -1.2, 0.3, 0.8, -0.1]
+}
