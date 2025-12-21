@@ -21,7 +21,7 @@ By the end of this module, the learner will be able to:
 ├── notebooks/
 │   └── week1_ml_foundations.ipynb
 └── exercises/
-└── challenge.md
+    └── challenge.md
 
 ---
 

@@ -25,8 +25,8 @@ By the end of this module, the learner will be able to:
 │   └── Dockerfile
 ├── requests/
 │   └── predict.http
-├── exercises/
-└── challenge.md
+└── exercises/
+    └── challenge.md
 
 ---
 

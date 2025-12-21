@@ -21,8 +21,8 @@ By the end of this module, the learner will be able to:
 │   └── experimentation_principles.md
 ├── notebooks/
 │   └── week2_experimentation.ipynb
-├── exercises/
-└── challenge.md
+└── exercises/
+    └── challenge.md
 
 ---
 
