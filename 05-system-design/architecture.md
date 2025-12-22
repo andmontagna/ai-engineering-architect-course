@@ -1,4 +1,4 @@
-# Minimal AI System Architecture (Week 5)
+# Minimal AI System Architecture
 
 This diagram represents the minimal AI system decomposed in
 `week5_system_decomposition.ipynb`.

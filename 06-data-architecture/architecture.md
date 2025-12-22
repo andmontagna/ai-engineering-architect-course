@@ -1,4 +1,4 @@
-# Data Architecture — AI System View (Week 6)
+# Data Architecture — AI System View
 
 This diagram extends the minimal system architecture from Week 5
 by making **data flows, storage layers, and responsibilities explicit**.
