@@ -13,7 +13,7 @@ By the end of this module, the learner will be able to:
 ---
 
 ## Module Structure
-
+```
 03-deployment/
 ├── README.md
 ├── theory/
@@ -27,7 +27,7 @@ By the end of this module, the learner will be able to:
 │   └── predict.http
 └── exercises/
     └── challenge.md
-
+```
 ---
 
 ## Theory Overview

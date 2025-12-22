@@ -13,7 +13,7 @@ By the end of this module, the learner will be able to:
 ---
 
 ## Module Structure
-
+```
 01-foundations/
 ├── README.md
 ├── theory/
@@ -22,7 +22,7 @@ By the end of this module, the learner will be able to:
 │   └── week1_ml_foundations.ipynb
 └── exercises/
     └── challenge.md
-
+```
 ---
 
 ## Theory Overview

@@ -13,6 +13,7 @@ By the end of this module, the learner will be able to:
 
 ## Module Structure
 
+```
 05-system-design/
 ├── README.md
 ├── architecture.md
@@ -22,7 +23,8 @@ By the end of this module, the learner will be able to:
 │   └── week5_system_decomposition.ipynb
 └── exercises/
     └── challenge.md
-    
+```
+
 ---
 
 ## Theory Overview

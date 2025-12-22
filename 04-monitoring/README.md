@@ -13,7 +13,7 @@ By the end of this module, the learner will be able to:
 ---
 
 ## Module Structure
-
+```
 04-monitoring/
 ├── README.md
 ├── theory/
@@ -22,7 +22,7 @@ By the end of this module, the learner will be able to:
 │   └── week4_monitoring.ipynb
 └── exercises/
     └── challenge.md
-
+```
 ---
 
 ## Theory Overview

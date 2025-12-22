@@ -21,10 +21,10 @@ flowchart LR
     B --> C
     C --> D
 
-    style A fill:#e3f2fd
-    style B fill:#e8f5e9
-    style C fill:#fff3e0
-    style D fill:#fce4ec
+    style A fill:#e3f2fd,color:#FFFFFF
+    style B fill:#e8f5e9,color:#FFFFFF
+    style C fill:#fff3e0,color:#FFFFFF
+    style D fill:#fce4ec,color:#FFFFFF
 ```
 
 #### Data Ingestion Service

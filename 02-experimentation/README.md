@@ -14,7 +14,7 @@ By the end of this module, the learner will be able to:
 ---
 
 ## Module Structure
-
+```
 02-experimentation/
 ├── README.md
 ├── theory/
@@ -23,7 +23,7 @@ By the end of this module, the learner will be able to:
 │   └── week2_experimentation.ipynb
 └── exercises/
     └── challenge.md
-
+```
 ---
 
 ## Theory Overview
