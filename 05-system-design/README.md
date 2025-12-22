@@ -67,6 +67,5 @@ The goal is **architectural reasoning**, not implementation completeness.
 ---
 
 ## References
-- “Designing Machine Learning Systems” — Chip Huyen
 - Google ML System Design guides
 - Architecture decision record (ADR) patterns
