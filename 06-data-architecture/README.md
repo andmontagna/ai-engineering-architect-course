@@ -12,7 +12,7 @@ By the end of this module, the learner will be able to:
 ---
 
 ## Module Structure
-
+```
 06-data-architecture/
 ├── README.md
 ├── architecture.md
@@ -22,7 +22,7 @@ By the end of this module, the learner will be able to:
 │   └── week6_data_flow.ipynb
 └── exercises/
     └── challenge.md
-
+```
 ---
 
 ## Theory Overview

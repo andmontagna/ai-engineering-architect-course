@@ -13,7 +13,7 @@ The goal is to show *where data lives*, *how it moves*, and *who owns it*.
 flowchart LR
     A[External Data Sources]
     B[Ingestion Layer]
-    C[Raw Data Store<br/>(Immutable)]
+    C[Raw Data Store]
     D[Feature Processing]
     E[Feature Store]
     F[Model Training]
