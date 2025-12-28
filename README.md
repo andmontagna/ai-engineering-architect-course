@@ -18,18 +18,18 @@ The course is suitable for practitioners progressing toward
 
 The curriculum follows a 12-week progression covering the full lifecycle of ML and AI systems:
 
-1. Foundations of ML and Deep Learning  
-2. Experimentation and reproducibility  
-3. Deployment patterns and operational constraints  
-4. Monitoring, drift detection, and observability  
-5. System design and architectural decision-making  
-6. Data platforms and governance  
-7. Retrieval-Augmented Generation (RAG)  
-8. LLM fine-tuning and optimisation  
-9. Security, compliance, and model robustness  
-10. Scaling strategies and distributed systems  
-11. Productisation and business alignment  
-12. Capstone project: full production AI system  
+1. Foundations of ML and Deep Learning
+2. Experimentation and reproducibility
+3. Deployment patterns and operational constraints
+4. Monitoring, drift detection, and observability
+5. System design and architectural decision-making
+6. Data platforms and governance
+7. Retrieval-Augmented Generation (RAG)
+8. LLM fine-tuning and adaptation
+9. Security, compliance, and model robustness [Soon]
+10. Scaling strategies and distributed systems [Soon]
+11. Productisation and business alignment [Soon]
+12. Capstone project: full production AI system [Soon] 
 
 Each module contains:
 - A module README  
